@@ -9,6 +9,6 @@ The milestone for this page can be found [here.](https://github.com/DIT112-V20/g
 6. The application should save the date, time and location of each delivery in the history log.
 # 
 **Non-functional requirements**
-1.
-2.
+
+1. 
 
