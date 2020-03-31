@@ -7,6 +7,7 @@ Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 # 
 **Features / Milestones**
 * [Obstacle Avoidance](https://github.com/DIT112-V20/group-10/wiki/Obstacle-avoidance)
+* [Driving Forward and Backward](https://github.com/DIT112-V20/group-10/wiki/Driving-Forward-and-Backward)
 * [Speed Control](https://github.com/DIT112-V20/group-10/wiki/Speed-Control)
 * [Stuck Alarm and Notification](https://github.com/DIT112-V20/group-10/wiki/Stuck-Alarm-and-Notification)
 * [History of Deliveries](https://github.com/DIT112-V20/group-10/wiki/The-Delivery's-History)
