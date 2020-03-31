@@ -1,12 +1,12 @@
 
 The milestone for this page can be found [here.](https://github.com/DIT112-V20/group-10/milestone/4)
 #
-**Functional requirements**
+## **Functional requirements**
 1. The application shall provide a control button that starts the car.
 2. The application shall provide a control button that stops the car from moving.
 
 
-**Non-functional requirements**
+## **Non-functional requirements**
 1. The control buttons shall be clear to see and intuitive to use.
 2. The car shall start to move or stop moving within 1-2 secs from the moment the user touches the control button.
 ### 
