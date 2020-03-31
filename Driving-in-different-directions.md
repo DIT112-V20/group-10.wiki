@@ -9,4 +9,3 @@ The milestone for this page can be found [here.](https://github.com/DIT112-V20/g
 ## **Non-functional Requirements**
 1. The control buttons shall be clear to see and intuitive to use.
 2. The car shall start to drive within 1-2 secs from the moment the user touches the control button.
-3. The control buttons shall be clear to see and intuitive to use.
