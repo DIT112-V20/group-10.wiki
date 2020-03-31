@@ -13,6 +13,7 @@ Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 * [Stuck Alarm and Notification](https://github.com/DIT112-V20/group-10/wiki/Stuck-Alarm-and-Notification)
 * [History of Deliveries](https://github.com/DIT112-V20/group-10/wiki/History-of-Deliveries)
 * [Auto Parking](https://github.com/DIT112-V20/group-10/wiki/Auto-Parking)
+* [Creating the App](https://github.com/DIT112-V20/group-10/wiki/Create-the-app)
 
 
 ### 
