@@ -7,6 +7,9 @@ The milestone for this page can be found [here.](https://github.com/DIT112-V20/g
 4. The user should be able to view the car on a map.
 5. The user should be able to view the velocity of the car.
 6. The user should be able to control the velocity of the car. 
+7. The user should be able to see the date, time, location and list of items of past deliveries from the application history log.
+
+
 # 
 **Non-functional requirements**
 
