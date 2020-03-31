@@ -1,5 +1,5 @@
 
-The milestone for this page can be found [here.](https://github.com/DIT112-V20/group-10/milestone/4)
+The milestone for this page can be found [here.](https://github.com/DIT112-V20/group-10/milestone/2)
 #
 ## **Functional requirements**
 1. The application shall provide a control button that starts the car.
