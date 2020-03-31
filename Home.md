@@ -7,5 +7,5 @@ Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 # 
 **Features / Milestones**
 * [Obstacle avoidance](https://github.com/DIT112-V20/group-10/wiki/Basic-obstacle-avoidance)
-* 
+* [Parking lot](https://github.com/DIT112-V20/group-10/wiki/Parking-Lot)
 ### 
