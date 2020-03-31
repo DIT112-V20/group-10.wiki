@@ -6,6 +6,8 @@ Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 * [The Team](https://github.com/DIT112-V20/group-10/wiki/The-Group-10-Team)
 # 
 **Features / Milestones**
-* [Obstacle avoidance](https://github.com/DIT112-V20/group-10/wiki/Basic-obstacle-avoidance)
-* [Parking lot](https://github.com/DIT112-V20/group-10/wiki/Parking-Lot)
+* [Obstacle Avoidance](https://github.com/DIT112-V20/group-10/wiki/Obstacle-avoidance)
+* [Stuck Alarm and Notification](https://github.com/DIT112-V20/group-10/wiki/Stuck-Alarm-and-Notification)
+* [History of Deliveries] (https://github.com/DIT112-V20/group-10/wiki/The-Delivery's-History)
+* [Parking Lot](https://github.com/DIT112-V20/group-10/wiki/Parking-Lot)
 ### 
