@@ -6,6 +6,6 @@ Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 * [The Team](https://github.com/DIT112-V20/group-10/wiki/The-Group-10-Team)
 # 
 **Features / Milestones**
-* Obstacle avoidance
+* [Obstacle avoidance](https://github.com/DIT112-V20/group-10/wiki/Basic-obstacle-avoidance)
 * 
 ### 
