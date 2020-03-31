@@ -11,7 +11,7 @@ Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 * [Driving in Different Directions](https://github.com/DIT112-V20/group-10/wiki/Driving-in-different-directions)
 * [Speed Control](https://github.com/DIT112-V20/group-10/wiki/Speed-Control)
 * [Stuck Alarm and Notification](https://github.com/DIT112-V20/group-10/wiki/Stuck-Alarm-and-Notification)
-* [History of Deliveries](https://github.com/DIT112-V20/group-10/wiki/The-Delivery's-History)
+* [History of Deliveries](https://github.com/DIT112-V20/group-10/wiki/History-of-Deliveries)
 * [Auto Parking](https://github.com/DIT112-V20/group-10/wiki/Auto-Parking)
 
 
