@@ -1,4 +1,5 @@
-
+The milestone for this page can be found [here.](https://github.com/DIT112-V20/group-10/milestone/7)
+# 
 ## Functional Requirements
 1. The car should send a notification to the app (user) when it gets stuck.
 2. The user should be able to see the current location of the device in the notification.
