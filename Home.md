@@ -13,7 +13,7 @@ Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 * [Speed Control](https://github.com/DIT112-V20/group-10/wiki/Speed-Control)
 * [Stuck Alarm and Notification](https://github.com/DIT112-V20/group-10/wiki/Stuck-Alarm-and-Notification)
 * [Parking](https://github.com/DIT112-V20/group-10/wiki/Parking)
-* [Creating the App](https://github.com/DIT112-V20/group-10/wiki/Create-the-app)
+* [Creating the App](https://github.com/DIT112-V20/group-10/wiki/Build-the-Android-Application)
 
 
 ### 
