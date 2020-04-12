@@ -1,11 +1,10 @@
 Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 
-# 
-**What is the _Magess Delivery Service_?**
+## **What is the _Magess Delivery Service_?**
 * [Introduction of Magess](https://github.com/DIT112-V20/group-10/wiki/Introduction)
 * [The Team](https://github.com/DIT112-V20/group-10/wiki/The-Group-10-Team)
-# 
-**Features / Milestones**
+
+## **Features / Milestones**
 * [Basic Obstacle Avoidance](https://github.com/DIT112-V20/group-10/wiki/Basic-Obstacle-avoidance)
 * [Bluetooth Connectivity](https://github.com/DIT112-V20/group-10/wiki/Bluetooth-Connectivity)
 * [Gas and Brake Controls](https://github.com/DIT112-V20/group-10/wiki/Gas-and-brake-controls)
