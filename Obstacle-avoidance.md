@@ -5,5 +5,5 @@ The milestone for this page can be found [here.](https://github.com/DIT112-V20/g
 2. The car shall change its direction when there is an object in front of it.
 ### 
 ## **Non-functional requirements**
-1. The car's sensor should detect an obstacle that is located 30 cm in front of it.
+1. The car's sensor should detect and stop before an obstacle that is located 30 cm in front of it.
 ### 
