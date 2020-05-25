@@ -1,13 +1,15 @@
-Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
-
-
-![](https://media.discordapp.net/attachments/531625756602793988/714448225884700692/Logo.jpg)
-
-Our Arduino-Smartcar 
-
-![](https://media.discordapp.net/attachments/691759757404536834/714460120079269978/IMG_20200525_144916.jpg?width=860&height=662)
+Welcome to **Group 10's** wiki for our <img src="https://media.discordapp.net/attachments/712637138469912576/714470345335111751/logo2.jpg" alt="logo" height="40"/> delivery service project.
 
 ***
+
+_Here we got a picture of our Arduino-Smartcar and it's ESP32-Board_
+
+<img src="https://media.discordapp.net/attachments/691759757404536834/714460120079269978/IMG_20200525_144916.jpg?width=860&height=662" alt="car" height="359"/>
+
+<img src="https://media.discordapp.net/attachments/691759757404536834/714467917554516079/IMG_20200525_152015.jpg?width=551&height=662" alt="board" height="359"/>
+
+#
+
 
 ## ***About us...***
 
@@ -24,6 +26,8 @@ Our Arduino-Smartcar
 * [Increase and decrease speed](https://github.com/DIT112-V20/group-10/wiki/Increase-and-decrease-speed)
 * [Basic Obstacle Avoidance](https://github.com/DIT112-V20/group-10/wiki/Obstacle-avoidance)
 * [Map function](https://github.com/DIT112-V20/group-10/wiki/Map-function)
+
+
 
 
 
