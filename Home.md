@@ -10,5 +10,5 @@ Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 * [Gas and Brake Controls](https://github.com/DIT112-V20/group-10/wiki/Gas-and-brake-controls)
 * [Increase and decrease speed](https://github.com/DIT112-V20/group-10/wiki/Increase-and-decrease-speed)
 * [Map function](https://github.com/DIT112-V20/group-10/wiki/Map-function)
-* [Wi-Fi Connectivity](https://github.com/DIT112-V20/group-10/wiki/Wi-Fi-Connectivity)
+* [Wi-Fi Connectivity](https://github.com/DIT112-V20/group-10/wiki/WiFi-connectivity)
 
