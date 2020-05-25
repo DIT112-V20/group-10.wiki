@@ -1,6 +1,6 @@
 Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 
-* [The Team](https://github.com/DIT112-V20/group-10/wiki/The-Group-10-Team)
+* [The Team](https://github.com/DIT112-V20/group-10/wiki/Group-10-Team)
 
 ## **Features / Milestones**
 * [Android Application](https://github.com/DIT112-V20/group-10/wiki/Android-Application)
