@@ -1,5 +1,7 @@
 Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
-![](https://media.discordapp.net/attachments/531625756602793988/714448145588944966/startscreen.jpg?width=467&height=662)
+![](https://media.discordapp.net/attachments/531625756602793988/714448225884700692/Logo.jpg)
+***
+
 
 * [The Team](https://github.com/DIT112-V20/group-10/wiki/Group-10-Team)
 
