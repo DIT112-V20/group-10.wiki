@@ -5,7 +5,7 @@ Welcome to **Group 10's** wiki for the _**Magess**_ delivery service project.
 
 Our Arduino-Smartcar 
 
-![](https://media.discordapp.net/attachments/691759757404536834/714453694866915328/IMG_20200418_200349.jpg?width=497&height=663)
+![](https://media.discordapp.net/attachments/691759757404536834/714460120079269978/IMG_20200525_144916.jpg?width=860&height=662)
 
 ***
 
