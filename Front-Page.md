@@ -24,7 +24,7 @@ _Here we got a picture of our Arduino-Smartcar and it's ESP32-Board_
 * [Driving in Different Directions](https://github.com/DIT112-V20/group-10/wiki/Driving-in-different-directions)
 * [Automatic driving](https://github.com/DIT112-V20/group-10/wiki/Automatic-driving)
 * [Increase and decrease speed](https://github.com/DIT112-V20/group-10/wiki/Increase-and-decrease-speed)
-* [Basic Obstacle Avoidance](https://github.com/DIT112-V20/group-10/wiki/Obstacle-avoidance)
+* [Obstacle Avoidance](https://github.com/DIT112-V20/group-10/wiki/Obstacle-avoidance)
 * [Map function](https://github.com/DIT112-V20/group-10/wiki/Map-function)
 
 
