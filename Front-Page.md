@@ -13,7 +13,7 @@ _Here we got a picture of our Arduino-Smartcar and it's ESP32-Board_
 
 ## ***About us...***
 
-* [The Team](https://github.com/DIT112-V20/group-10/wiki/Group-10-Team)
+* [The Team](https://github.com/DIT112-V20/group-10/wiki/Magess---Group-%2310)
 
 
 ## ***Features***
