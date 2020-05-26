@@ -19,6 +19,9 @@
 ## _**Non-functional requirements**_
 
 ### 1. The application should have distinguishable buttons.
+* The various buttons are designed to be intuitive and clearly stated.
 ### 2. The application should have clearly labelled buttons.
+* Wording of the buttons are chosen to truly follow the intention of the functionality.
 ### 3. The application should have standard UI patterns.
+* The UI follows what we consider suitable for an application driving a vehicle. For example, arrows indicating the heading of the car.
 
