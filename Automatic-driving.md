@@ -13,6 +13,6 @@
 ## **Non-functional Requirements**
 1. The automatic driving button should be intuitive by being clearly positioned and easy to use.
 
-2. The car shall switch from automatic driving to manual control within 3-5 secs from the moment the user touches the control button.
+2. The car shall switch from automatic driving to manual control within 3-5 secs from the moment the user sends the command to the car.
 
 ## **User Stories**
