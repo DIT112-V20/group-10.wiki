@@ -3,9 +3,9 @@ The milestone for this page can be found [here.](https://github.com/DIT112-V20/g
 ## **Functional requirements**
 1. The user should be able to control the speed of the car using the application.
 
-    1.1 The user shall decrease the speed of the car.
+      1.1 The user shall decrease the speed of the car.
 
-    1.2 The user shall increase the speed of the car.
+      1.2 The user shall increase the speed of the car.
 
 2. The user should be able to see the current velocity of the car in the application.
 
