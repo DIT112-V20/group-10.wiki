@@ -32,7 +32,7 @@
 
 
 
-## **Relevant User Stories**
+## **User Stories**
 1. [UI prototypes](https://github.com/DIT112-V20/group-10/issues/23)
 2. [Add Wi-Fi functionality to the Android app](https://github.com/DIT112-V20/group-10/issues/24)
 
