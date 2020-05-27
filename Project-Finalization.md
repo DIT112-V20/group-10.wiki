@@ -3,14 +3,21 @@
 ***
 
 ## Functional Requirements
-1. 
+1. Each milestone shall have a wiki page that contains its functional, non-functional requirements, and relevant user stories.
 
-2. 
+2. Every issue shall be linked with the milestone that covers it.
 
-  
+3. The README.md file shall be re-edited and re-written to cover all the changes that have been made during the project.
+
+4. A demonstration video of the team's Magess product shall be filmed, edited and published on YouTube.  
+
+5. The demonstration video shall showcase all of the functionalities that the product could offer to the user. 
 
 ## Non-functional Requirements
-1. 
+1. The information listed in the wiki pages and the README.md file shall be complete, cohesive, and easy to follow.
+
+
+2. The demonstration video shall be easy to follow, and showcases the product in a clear and understandable manner.
 
 
 ## User Stories 
