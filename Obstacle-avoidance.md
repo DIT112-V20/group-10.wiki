@@ -4,6 +4,7 @@
 
 ## **Functional requirements**
 1. The car shall detect objects from the front and avoid contact.
+
 2. The car shall change its direction when there is an object in front of it.
 ### 
 ## **Non-functional requirements**
