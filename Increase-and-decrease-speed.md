@@ -1,7 +1,7 @@
 The milestone for this page can be found [here.](https://github.com/DIT112-V20/group-10/milestone/4)
 ### 
 ## **Functional requirements**
-1. The user shall be able to control the speed of the car using the application.
+1. The user should be able to control the speed of the car using the application.
 
     1.1 The user shall decrease the speed of the car.
 
