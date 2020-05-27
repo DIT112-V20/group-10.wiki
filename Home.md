@@ -1,6 +1,6 @@
 # Welcome to **Group 10's** wiki for the <img src="https://media.discordapp.net/attachments/712637138469912576/714470345335111751/logo2.jpg" alt="logo" height="40"/> delivery service project.
 ***
-### _Here we got a picture of our Arduino-Smartcar and it's ESP32-Board._
+### _Here are pictures of our Arduino-Smartcar and its ESP32-Board._
 
 <img src="https://media.discordapp.net/attachments/691759757404536834/714460120079269978/IMG_20200525_144916.jpg?width=860&height=662" alt="car" height="250"/>
 
