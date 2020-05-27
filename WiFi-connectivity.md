@@ -18,10 +18,10 @@
 
 
 ## User Stories 
-[Add Wi-Fi functionality to the Android app](https://github.com/DIT112-V20/group-10/issues/24)
+1. [Add Wi-Fi functionality to the Android app](https://github.com/DIT112-V20/group-10/issues/24)
 
-[Send data to the Smart Car](https://github.com/DIT112-V20/group-10/issues/22)
+2. [Send data to the Smart Car](https://github.com/DIT112-V20/group-10/issues/22)
 
-[Send data/commands to the Smart Car](https://github.com/DIT112-V20/group-10/issues/21)
+3. [Send data/commands to the Smart Car](https://github.com/DIT112-V20/group-10/issues/21)
 
-[App connects to the car within 30-40 secs](https://github.com/DIT112-V20/group-10/issues/20)
+4. [App connects to the car within 30-40 secs](https://github.com/DIT112-V20/group-10/issues/20)
