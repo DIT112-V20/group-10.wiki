@@ -3,12 +3,12 @@
 ***
 
 ## **Functional requirements**
-1. The car shall detect objects from the front and avoid contact.
+1. The smart car shall detect objects from the front and avoid contact.
 
-2. The car shall change its direction when there is an object in front of it.
+2. The smart car shall change its direction when there is an object in front of it.
 ### 
 ## **Non-functional requirements**
-1. The car's sensor should detect and stop before an obstacle that is located 35 cm in front of it.
+1. The smart car's sensor should detect and stop before an obstacle that is located 35 cm in front of it.
 ### 
 
 ## **User Stories**
