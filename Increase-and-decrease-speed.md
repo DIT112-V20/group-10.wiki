@@ -1,5 +1,7 @@
-The milestone for this page can be found [here.](https://github.com/DIT112-V20/group-10/milestone/4)
-### 
+### The milestone for this page can be found [here.](https://github.com/DIT112-V20/group-10/milestone/4)
+
+***
+
 ## **Functional requirements**
 1. The user should be able to control the speed of the car using the application.
 
@@ -15,3 +17,8 @@ The milestone for this page can be found [here.](https://github.com/DIT112-V20/g
 
 2. The car shall accelerate and decelerate moderately and as accurately as possible.
 ### 
+
+## User Stories 
+1. [Increase speed](https://github.com/DIT112-V20/group-10/issues/16)
+
+2. [Decrease speed](https://github.com/DIT112-V20/group-10/issues/17)
