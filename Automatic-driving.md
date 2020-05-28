@@ -16,4 +16,4 @@
 2. The car shall switch from automatic driving to manual control within 3-5 secs from the moment the user sends the command to the car.
 
 ## **User Stories**
-1.(Drive forward automatically)[https://github.com/DIT112-V20/group-10/issues/55] 
+1. [Drive forward automatically](https://github.com/DIT112-V20/group-10/issues/55) 
