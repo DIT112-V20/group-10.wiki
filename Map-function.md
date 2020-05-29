@@ -9,6 +9,8 @@
 
 2. The map shall display the location of the car in the android app.
 
+3. The user should be able to choose the type of map.
+
 ## **Non-functional requirements**
 1. The Google API-key is enabled for Google Maps SDK.
 
